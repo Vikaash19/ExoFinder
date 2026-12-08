@@ -1,0 +1,10 @@
+# Python Cache
+__pycache__/
+*.pyc
+.vscode/
+
+# Massive Kaggle Dataset (7.5GB - DO NOT UPLOAD)
+data/
+
+# Temporary upload files
+temp_upload*

@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+astropy
+lightkurve
+wotan
+scikit-learn
+torch
+streamlit
