@@ -41,7 +41,24 @@ By measuring the **Reconstruction Error (MSE)**, ExoFinder flags high-anomaly wi
 
 ## 🛠️ How to Run Locally
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/ExoFinder.git
-   cd ExoFinder
+### 1. Clone the repository
+```bash
+git clone https://github.com/Vikaash19/ExoFinder.git
+cd ExoFinder
+```
+
+### 2. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Train the VAE (Optional)
+*(Note: A pre-trained model is already included in `models/vae_model.pth`. You can use it directly or retrain it using your local Kaggle data).*
+```bash
+python train_vae.py
+```
+
+### 4. Launch the Dashboard
+```bash
+streamlit run app.py
+```
